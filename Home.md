@@ -6,4 +6,4 @@ Welcome to the shopify-liquid wiki!
 
 * [[Operators]]
 
-* [[Whitespace Contro]]
+* [[Whitespace Control]]
