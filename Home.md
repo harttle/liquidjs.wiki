@@ -5,3 +5,5 @@ Welcome to the shopify-liquid wiki!
 * [[Builtin Filters]]
 
 * [[Operators]]
+
+* [[Whitespace Contro]]
