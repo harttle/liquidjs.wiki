@@ -27,7 +27,7 @@ strip whitespace from left or right. For example:
 {{ author }}
 ```
 
-Outputs
+Outputs:
 
 ```
 harttle
