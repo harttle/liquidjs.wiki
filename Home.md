@@ -6,4 +6,6 @@ Welcome to the shopify-liquid wiki!
 
 * [[Operators]]
 
+* [[Truthy and Falsy]]
+
 * [[Whitespace Control]]
