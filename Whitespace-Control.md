@@ -1,4 +1,4 @@
-Like other variants of Liquid, shopify-liquid supports whitespace control markups.
+Like other variants of Liquid, liquidjs supports whitespace control markups.
 In addition, you can change the default behaviors during construction.
 
 ## via Markups
@@ -37,7 +37,7 @@ harttle
 
 ## via Options
 
-[shopify-liquid][shopify-liquid] will **NOT** trim any whitespace by default.
+[liquidjs][liquidjs] will **NOT** trim any whitespace by default.
 By specifying `options.trim_left` or `options.trim_right`, 
 you can change this default behavior. 
 
@@ -45,6 +45,6 @@ Note that the `trim_right` and `trim_left` only change the behavior of `{{ }}` a
 which means `{{-` (or `{%-`) will always trim whitespace from the left, 
 and `-}}` (or `-%}`) will always trim whitespace from the right regardless of the `trim_left` and `trim_right` options.
 
-For details of these options, see: <https://github.com/harttle/shopify-liquid>
+For details of these options, see: <https://github.com/harttle/liquidjs>
 
-[shopify-liquid]: https://github.com/harttle/shopify-liquid
+[liquidjs]: https://github.com/harttle/liquidjs

@@ -1,4 +1,4 @@
-Welcome to the shopify-liquid wiki!
+Welcome to the liquidjs wiki!
 
 * [[Builtin Tags]]
 
