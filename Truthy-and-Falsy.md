@@ -4,19 +4,19 @@ Everything other than `false` and `nil` is truthy in the ruby version, see: <htt
 
 In this JavaScript version, things are slightly different:
 
-value        | truthy | falsy
----          | ---    | ---
-`true`         | ✔️ | 
-`false`        |    | ✔️
-`null`         |    | ✔️
-`undefined`    |    | ✔️
-`string`       | ✔️ |	 
-`empty string` | ✔️ |
-`0`            | ✔️ |
-`integer`	     | ✔️ | 
-`float`	     | ✔️ |
-`array`        | ✔️ | 
-`empty array`  | ✔️ |
+value          | truthy | falsy
+---            | ---    | ---
+`true`         | ✔️      | 
+`false`        |        | ✔️
+`null`         |        | ✔️
+`undefined`    |        | ✔️
+`string`       | ✔️      |	 
+`empty string` | ✔️      |
+`0`            | ✔️      |
+`integer`	   | ✔️      |
+`float`	       | ✔️      |
+`array`        | ✔️      |
+`empty array`  | ✔️      |
 
 [ruby]: https://shopify.github.io/liquid
 [sl]: https://www.npmjs.com/package/liquidjs

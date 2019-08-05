@@ -38,10 +38,10 @@ harttle
 
 To enable whitespace control without spreading changes, use these options:
 
-* `trim_tag_left`
-* `trim_tag_right`
-* `trim_value_right`
-* `trim_value_right`
+* `trimTagLeft`
+* `trimTagRight`
+* `trimValueRight`
+* `trimValueRight`
 
 [liquidjs][liquidjs] will **NOT** trim any whitespace by default, i.e. above options all default to `false`.
 For details of these options, see the [README](https://github.com/harttle/liquidjs).
