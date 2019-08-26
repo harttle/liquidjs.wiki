@@ -23,7 +23,7 @@ engine.registerTag('upper', {
         this.str = tagToken.args; // name
     },
     render: async function(scope, hash) {
-        var str = await Liquid.evalValue(this.str, scope); // 'alice'
+        var str = await this.liquid.evalValue(this.str, scope); // 'alice'
         return str.toUpperCase()  // 'Alice'
     }
 });
