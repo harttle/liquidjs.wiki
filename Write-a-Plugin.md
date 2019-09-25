@@ -32,4 +32,9 @@ engine
 
 ## Plugin List
 
-See <https://github.com/harttle/liquidjs>.
+See <https://github.com/harttle/liquidjs#differences-and-limitations>.
+
+Since this library excludes certain features that are available on the Shopify platform but not on the [Shopify/liquid](https://github.com/Shopify/liquid/) repo, see the following plugins that backfill those features:
+
+* Sections Tags (WIP): https://github.com/harttle/liquidjs-section-tags
+* Color Filters: https://github.com/harttle/liquidjs-color-filters
