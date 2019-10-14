@@ -7,10 +7,11 @@
     * [Whitespace Control](/harttle/liquidjs/wiki/Whitespace-Control)
     * [Register Filters/Tags](/harttle/liquidjs/wiki/Register-Filters-Tags)
     * [Plugins](/harttle/liquidjs/wiki/Plugins)
-    * [Migrate to 9.0.0](/harttle/liquidjs/wiki/Migrate-to-9)
 * [API](https://harttle.github.io/liquidjs)
     * [Options](https://harttle.github.io/liquidjs/interfaces/_liquid_options_.liquidoptions.html)
     * [Builtin Filters](/harttle/liquidjs/wiki/Builtin-Filters)
     * [Builtin Tags](/harttle/liquidjs/wiki/Builtin-Tags)
     * [Operators](/harttle/liquidjs/wiki/Operators)
     * [Truthy and Falsy](/harttle/liquidjs/wiki/Truthy-and-Falsy)
+* Misc
+    * [Migrate to 9.0.0](/harttle/liquidjs/wiki/Migrate-to-9)
