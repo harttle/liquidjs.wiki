@@ -35,7 +35,7 @@ echo '{{"hello" | capitalize}}' | npx liquidjs
 There's [a live demo][jsfiddle] on JSFiddle, and a list of demo projects in [the demo/ directory][demo-dir]
 
 * [JSFiddle][jsfiddle]
-* [Demo for Node.js](/harttle/liquidjs/blob/master/demo/node/)
+* [Demo for Node.js](/harttle/liquidjs/blob/master/demo/nodejs/)
 * [Demo in TypeScript](/harttle/liquidjs/blob/master/demo/typescript/)
 * [Demo for Browser Usage](/harttle/liquidjs/blob/master/demo/browser/)
 * [Demo for Express.js Usage](/harttle/liquidjs/blob/master/demo/express/)
@@ -43,7 +43,7 @@ There's [a live demo][jsfiddle] on JSFiddle, and a list of demo projects in [the
 
 ## Documentation
 
-The tutorials contains a list of articles for advanced use cases, performance optimization and extending liquidjs.
+The tutorial contains a list of articles for advanced use cases, performance optimization and extending liquidjs.
 
 * [Render a Template File](/harttle/liquidjs/wiki/Render-a-File)
 * [Caching](/harttle/liquidjs/wiki/Caching)
@@ -52,7 +52,6 @@ The tutorials contains a list of articles for advanced use cases, performance op
 * [Whitespace Control](/harttle/liquidjs/wiki/Whitespace-Control)
 * [Register Filters/Tags](/harttle/liquidjs/wiki/Register-Filters-Tags)
 * [Plugins](/harttle/liquidjs/wiki/Plugins)
-* [Migrate to 9.0.0](/harttle/liquidjs/wiki/Migrate-to-9)
 
 The [API Reference](https://harttle.github.io/liquidjs/classes/_liquid_.liquid.html) provides detailed descriptions for classes, methods and properties.
 
@@ -64,3 +63,5 @@ The [API Reference](https://harttle.github.io/liquidjs/classes/_liquid_.liquid.h
 
 [jsfiddle]: https://jsfiddle.net/x43eb0z6/
 [demo-dir]: https://github.com/harttle/liquidjs/tree/master/demo
+[pp]: https://github.com/taylorhakes/promise-polyfill
+[caniuse-promises]: http://caniuse.com/#feat=promises

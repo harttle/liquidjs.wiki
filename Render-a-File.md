@@ -46,6 +46,39 @@ var engine = new Liquid({
 });
 ```
 
+## Abstract File System
+
+LiquidJS defines an abstract file system interface in [src/fs/ifs.ts][ifs] and the default implementation is [src/fs/node.ts][fs-node] for Node.js and [src/fs/browser.ts][fs-browser] for the browser bundle.
+
+The `Liquid` constructor provides a [fs][fs] option to specify the file system implementation. It's supposed to be used to define customized template fetching logic, i.e. fetch template from a database table, like:
+
+```javascript
+var engine = new Liquid({
+    fs: {
+        readFileSync (file) {
+            return db.model('Template').findByIdSync(file).text
+        },
+        await readFile (file) {
+            const template = await db.model('Template').findById(file)
+            return template.text
+        },
+        existsSync () {
+            return true
+        },
+        await exists () {
+            return true
+        },
+        resolve(root, file, ext) {
+            return file
+        }
+    }
+});
+```
+
+[fs]: https://harttle.land/liquidjs/interfaces/_liquid_options_.liquidoptions.html#fs
+[ifs]: https://github.com/harttle/liquidjs/blob/master/src/fs/ifs.ts
+[fs-node]: https://github.com/harttle/liquidjs/blob/master/src/fs/node.ts
+[fs-browser]: https://github.com/harttle/liquidjs/blob/master/src/fs/browser.ts
 [layout]: https://help.shopify.com/en/themes/liquid/tags/theme-tags#layout
 [include]: https://help.shopify.com/themes/liquid/tags/theme-tags#include
 [renderFile]: https://harttle.land/liquidjs/classes/_liquid_.liquid.html#renderfile
