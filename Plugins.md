@@ -1,7 +1,7 @@
 A number of tags and filters can be encapsulated into a **plugin**, which will be typically installed via npm.
 This article provides information about how to create and use a plugin
 
-## A Simple Plugin
+## Write a Plugin
 
 We'll make a plugin to upper case every letter of the input,
 save the following snippet to `upup.js`:
@@ -17,7 +17,7 @@ module.exports = function (Liquid) {
 }
 ```
 
-## Introduce a Plugin
+## Use a Plugin
 
 Simply pass the plugin function into the `.plugin()` method:
 
@@ -38,3 +38,5 @@ Since this library excludes certain features that are available on the Shopify p
 
 * Sections Tags (WIP): https://github.com/harttle/liquidjs-section-tags
 * Color Filters: https://github.com/harttle/liquidjs-color-filters
+
+> Feel free to add yours, this file is publicly editable.
