@@ -83,4 +83,6 @@ var engine = new Liquid({
 [include]: https://help.shopify.com/themes/liquid/tags/theme-tags#include
 [renderFile]: https://harttle.land/liquidjs/classes/_liquid_.liquid.html#renderfile
 [renderFileSync]: https://harttle.land/liquidjs/classes/_liquid_.liquid.html#renderfilesync
+[parseFile]: https://harttle.land/liquidjs/classes/_liquid_.liquid.html#parsefile
+[parseFileSync]: https://harttle.land/liquidjs/classes/_liquid_.liquid.html#parsefilesync
 [root]: https://harttle.land/liquidjs/interfaces/_liquid_options_.liquidoptions.html#root
