@@ -1,7 +1,7 @@
 ## Register Filters
 
 ```javascript
-// Usage: {{ name | uppper }}
+// Usage: {{ name | upper }}
 engine.registerFilter('upper', v => v.toUpperCase())
 ```
 
