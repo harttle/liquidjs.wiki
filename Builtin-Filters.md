@@ -48,3 +48,4 @@ Filter | Document | Source | Test
 `url_decode` | [Document](https://shopify.github.io/liquid/filters/url_decode) | [Source](/harttle/liquidjs/blob/master/src/builtin/filters/url.ts) | [Test](/harttle/liquidjs/blob/master/test/integration/builtin/filters/url.ts)
 `url_encode` | [Document](https://shopify.github.io/liquid/filters/url_encode) | [Source](/harttle/liquidjs/blob/master/src/builtin/filters/url.ts) | [Test](/harttle/liquidjs/blob/master/test/integration/builtin/filters/url.ts)
 `where` | [Document](https://shopify.github.io/liquid/filters/where/) | [Source](/harttle/liquidjs/blob/master/src/builtin/filters/array.ts) | [Test](/harttle/liquidjs/blob/master/test/integration/builtin/filters/array.ts)
+`json` | [Document](https://shopify.dev/docs/liquid/reference/filters/additional-filters#json) | [Source](/harttle/liquidjs/blob/master/src/builtin/filters/object.ts) | [Test](/harttle/liquidjs/blob/master/test/integration/builtin/filters/object.ts)
